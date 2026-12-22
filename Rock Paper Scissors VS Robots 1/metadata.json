@@ -1,0 +1,6 @@
+{
+  "name": "Hula Hoop — Rock🪨Paper📜Scissors✂️ Game",
+  "description": "Simultaneous two-team 3D Hula Hoop & Rock-Paper-Scissors classroom race game with Vocabulary, Fill in the Blanks, Word Order, Atatürk sentences, cheerful music, and custom card editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
